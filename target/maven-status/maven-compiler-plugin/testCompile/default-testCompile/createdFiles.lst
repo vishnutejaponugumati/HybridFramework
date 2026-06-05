@@ -1,0 +1,4 @@
+stepDefinitions\LoginSteps.class
+Automation\HybridFramework\AbstractSeleniumRichfacesTestCase.class
+runners\TestRunner.class
+stepDefinitions\SignupSteps.class

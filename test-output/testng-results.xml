@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-03T15:26:58 IST" name="HybridFrameworkSuite" finished-at="2026-06-03T15:30:01 IST" duration-ms="183475">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@24111ef1]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-06-03T15:26:58 IST" name="BDD Tests" finished-at="2026-06-03T15:30:01 IST" duration-ms="183475">
+      <class name="runners.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@24111ef1]" started-at="2026-06-03T15:26:59 IST" name="setUpClass" finished-at="2026-06-03T15:26:59 IST" duration-ms="741" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@604f2bd2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@24111ef1]" started-at="2026-06-03T15:26:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-03T15:27:36 IST" duration-ms="36724" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Sign up new user with full details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["E commerce end to end flow"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Expected user to be logged in after signup expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Expected user to be logged in after signup expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at stepDefinitions.CommonSteps.account_should_be_created_successfully(CommonSteps.java:86)
+at ✽.account should be created successfully(file:///F:/Vishnuteja/HybridFramework/src/test/resources/features/PlaceOrder.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@24111ef1]" started-at="2026-06-03T15:27:36 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-03T15:30:01 IST" duration-ms="145056" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login with created user and add products to cart and checkout"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["E commerce end to end flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@24111ef1]" started-at="2026-06-03T15:30:01 IST" name="tearDownClass" finished-at="2026-06-03T15:30:01 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runners.TestRunner -->
+    </test> <!-- BDD Tests -->
+  </suite> <!-- HybridFrameworkSuite -->
+</testng-results>
